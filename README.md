@@ -1,2 +1,10 @@
 # codex-test
-This repository is used for ChatGPT Codex integration.
+モダンなUIを備えたシングルページサイト「NovaSphere」のサンプルです。`index.html`をブラウザで開くだけで体験できます。
+
+## 構成
+
+- `index.html` – セマンティックなレイアウトでヒーロー、サービス紹介、CTAなどを実装。
+- `styles.css` – グラスモーフィズムを取り入れたモダンなビジュアルとレスポンシブ対応。
+- `script.js` – モバイルナビゲーションのトグルと送信完了トーストのインタラクションを実装。
+
+ローカルで動作確認する場合は、任意の静的サーバー（`python -m http.server`など）で公開してください。
